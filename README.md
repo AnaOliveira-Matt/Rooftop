@@ -7,7 +7,7 @@
 
 ### Ajustes e melhorias
 
-O projeto foi voltado para o aprendizado da propriedade, tendo assim alguns problemas originados da propriedade:
+O projeto foi voltado para o aprendizado da propriedade, tendo assim alguns problemas diante das limitações impostas:
 
 - [x] Responsividade 0
 - [x] Deformação dos elementos
